@@ -12,7 +12,7 @@ p{
     text-align: justify;
 }
 
-/* Barra superior */
+/*#region Barra superior */
 .navbar {
     display: flex;
     justify-content: space-between; /* Título a la izquierda, iconos a la derecha */
@@ -34,6 +34,7 @@ p{
     display: flex;
     gap: 1.5rem;
     align-items: center;
+    margin-right: 2em;
 }
 .navbar li a {
     display: flex;
@@ -44,7 +45,6 @@ p{
     text-decoration: none;
     transition: transform 0.3s ease, color 0.3s ease;
 }
-
 
 /* Hover general */
 .navbar li a:hover {
@@ -58,37 +58,38 @@ p{
 
 /* Imagen del icono de Itch.io */
 #itchioLink img {
-    margin-right: 2em;
     width: 5.5em;
     height: 1.2em;
     object-fit: contain;   /* evita deformar la imagen */
     filter: brightness(0) invert(1); /* la hace blanca si la barra es oscura */
-    transition: filter 0.3s, transform 0.3s; /* suaviza el efecto hover */
+    /* transition: filter 0.3s, transform 0.3s; /* suaviza el efecto hover */
 }
 
 #itchioLink img:hover {
     filter: brightness(0.6); /* menos brillo = más oscuro */
-    transform: scale(1.1);             /* pequeño zoom al pasar el mouse */
+    /* transform: scale(1.1);              pequeño zoom al pasar el mouse */
 }
 
+/*#endregion */
 
 
-/*PROJECTS SECTION*/
-.projects-section{
+/*#region PROJECTS SECTION*/
+.ProjectsSection{
     margin-top: 9em;
     padding: 2em 2em;
     background-color: #121212;
     color: #ffffff;
 }
 
-.projects-section h2 {
+.ProjectsSection h2 {
     text-align: center;
     margin-bottom: 2rem;
     font-size: 2.5rem;
     color: rgb(199, 153, 239);
 }
 
-.projects-container {
+
+.ProjectsContainer {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     grid-auto-flow: row;
@@ -99,49 +100,104 @@ p{
     padding:0 1rem;
 }
  @media (max-width:700px){
-      .projects-container{ grid-template-columns: 1fr; }
+      .ProjectsContainer{ grid-template-columns: 1fr; }
     }
+/*#endregion*/
 
-.project-card {
+
+/*#region PROJECTS CARDS*/
+.ProjectCard {
     background-color: #1e1e1e;
     border-radius: 8px;
     overflow: hidden;
-    transition: transform 0.3s, box-shadow 0.3s;
+    /*transition: transform 0.3s, box-shadow 0.3s;*/
+    position: relative;
+
+    opacity: 1;
+
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.3s ease,
+        opacity 0.6s ease;
 }
-.project-card.visible {
+.ProjectCard.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-.project-card a {
+.ProjectCard::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(19, 19, 19, 0.6),
+        transparent
+    );
+    opacity: 0;
+    transition: opacity 0.2s;
+
+    pointer-events: none;
+}
+
+.ProjectCard:hover::after {
+    opacity: 0.7;
+}
+
+.ProjectCard:hover {
+    /*transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);*/
+    transform: translateY(-15px) scale(1.02);
+    
+    box-shadow: 
+    0 10px 25px rgba(0,0,0,0.6),
+    0 0 15px rgba(199, 153, 239, 0.3);
+}
+
+
+.ProjectCard a {
     text-decoration: none;
     color: inherit;
     display: block;
 }
 
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
-}
-
-.project-card img {
+.ProjectCard img {
     width: 100%;
     height: auto;
+    filter: brightness(0.8);
     display: block;
+
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+.ProjectCard:hover img {
+    transform: scale(1.05);
+    filter: brightness(1);
 }
 
-.project-card h3 {
+
+.ProjectCard h3 {
     margin: 1rem;
     font-size: 1.5rem;
     color: #6e5494;
+
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;     /* máximo 2 líneas */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    line-height: 1.3;
+
+    /* white-space: normal;         Permite los saltos de línea.
+    word-break: break-word;         Rompe las palabras. */
 }
 
-.project-card p {
+.ProjectCard p {
     margin: 0 1rem 1rem;
     line-height: 1.4;
 }
 
-.project-card .btn {
+.ProjectCard .btn {
     display: inline-block;
     margin: 0 1rem 1rem;
     padding: 0.5rem 1rem;
@@ -152,6 +208,8 @@ p{
     transition: background-color 0.3s;
 }
 
-.project-card .btn:hover {
+.ProjectCard .btn:hover {
     background-color: #ab85d5;
 }
+
+/*#endregion */

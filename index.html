@@ -5,64 +5,152 @@
         <link rel="stylesheet" href="firstStyle.css">
         <title>Enne27 Portfolio</title>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-        <link href="javaScript.js">
+        <script src="javaScript.js"></script>
     </head>
 
     <body>
-        <nav id="nav" class="navbar">
-            <h1 id="title">Enne27</h1>
-            <ul>
-                <li><a href="https://github.com/Enne27" target="_blank"><i class="fab fa-github"></i></a></li>
-                <li id="itchioLink"><a href="https://enne43.itch.io/" target="_blank"><img src="Images/itch-io.png" alt="ItchioLogo"></a></li>
-            </ul>
-        <!--<li><a href="https://linkedin.com/in/user" target="_blank">LinkedIn</a></li>-->
-        </nav>
-        <section id="projects" class="projects-section">
-            <h2>Proyectos</h2>
-            <div class="projects-container">
+
+        <header>
+            <nav id="nav" class="navbar">
+                <h1 id="title">Enne27</h1>
+                <ul>
+                    <li><a href="https://github.com/Enne27" target="_blank"><i class="fab fa-github"></i></a></li>
+                    <li id="itchioLink"><a href="https://enne43.itch.io/" target="_blank"><img src="Images/itch-io.png" alt="ItchioLogo"></a></li>
+                </ul>
+            <!--<li><a href="https://linkedin.com/in/user" target="_blank">LinkedIn</a></li>-->
+            </nav>
+        </header>
+
+        <!--#region PROYECTOS_DESTACADOS-->
+        <section id="SelectedProjects" class="ProjectsSection">
+            <h2>Proyectos destacados</h2>
+            
+            <div class="ProjectsContainer">
                 <!--NINONINO-->
-                <div class="project-card">
+                <div class="ProjectCard">
                     <a href="SubPages/NiNoNiNo.html">
                         <img id="NiNoNiNo" src="Images/NiNoNiNo_Portada.png" alt="Banner NiNoNiNo"/>   
                         <h3>NiNoNiNo</h3>
+                        <p>⏱ Cada segundo cuenta. Cada decisión importa.</p> 
                         <p>Serious game sobre emergencias sanitarias realizado como proyecto intercentros.</p>
-                    </a>
-               </div>
-
-               <!--POTION MEMORIES-->
-                <div class="project-card">
-                    <a href="">
-                        <img src="" alt="Logo Potion Memories"/>
-                        <h3>Potion Memories</h3>
-                        <p>Proyecto individual.</p>
-                    </a>
-                </div>
-               
-                <!--PECERA IA-->
-                <div class="project-card">
-                    <a href="">
-                        <img src="" alt=""/>
-                        <h3>IA FISH</h3>
-                        <p></p>
-                    </a>
-                </div>
-
-                <!--UNREAL-->
-                <div class="project-card">
-                    <a href="">
-                        <img src="" alt=""/>
-                        <h3>Unreal</h3>
-                        <p></p>
                     </a>
                 </div>
                 
+                
+                <!--POTION MEMORIES-->
+                <div class="ProjectCard">
+                    <a href="">
+                        <img id="PotionMemories" src="" alt="Logo Potion Memories"/>
+                        <h3>Potion Memories</h3>
+                        <p>Aventura individual.</p>
+                    </a>
+                </div>
+                
+                
+                <!--PhotoMode-->
+                <div class="ProjectCard">
+                    <a href="">
+                        <img src="" alt=""/>
+                        <h3>PooposoChat: Photomode</h3>
+                        <p>Versión de cámara del PooposoChat original.</p>
+                    </a>
+                </div>
+                
+                
+                <!--PECERA IA-->
+                <div class="ProjectCard">
+                    <a href="">
+                        <img src="" alt=""/>
+                        <h3>IA FISH</h3>
+                        <p>Simulación de pecera interactiva.</p>
+                    </a>
+                </div>
+                
+                
+                <div class="ProjectCard">
+                    <a href="">
+                        <img id="" src="" alt=""/>
+                        <h3>EnneChat</h3>
+                        <p>Chat personal sin memoria entre varios usuarios.</p>
+                    </a>
+                </div>
+                
+                
+                <div class="ProjectCard">
+                    <a href="">
+                        <img id="" src="" alt=""/>
+                        <h3>VR Cortes</h3>
+                        <p>Eres un samurái. Cumple con tu deber y defiende tu templo de los enemigos.</p>
+                    </a>
+                </div>
+                
+                
+                <!--UNREAL Multiplayer-->
+                <div class="ProjectCard">
+                    <a href="">
+                        <img src="" alt=""/>
+                        <h3>Unreal Wars</h3>
+                        <p>Guerras espaciales multijugador.</p>
+                    </a>
+                </div>
+                
+                
+                
             </div>
-<!--<div class="project-card">
-    <img src="" alt=""/>    
-    <h3></h3>
-    <p></p>
-    </div>-->
         </section>
+        <!--#endregion-->
+
+        <!--#region ANDROID-->
+            <section id = "Android" class="ProjectsSection">
+                <div class="ProjectsContainer">
+
+                    <h2>Otros Proyectos</h2>
+                    <h3>Android Studio</h3>
+
+                    <div class="ProjectCard">
+                        <a href="">
+                            <img id="" src="" alt=""/>
+                            <h3>PIANO</h3>
+                            <p></p>
+                        </a>
+                    </div>
+
+
+                    <div class="ProjectCard">
+                        <a href="">
+                            <img id="" src="" alt=""/>
+                            <h3>Space Invaders</h3>
+                            <p></p>
+                        </a>
+                    </div>
+
+                    <div class="ProjectCard">
+                        <a href="">
+                            <img id="" src="" alt=""/>
+                            <h3>Calculator</h3>
+                            <p></p>
+                        </a>
+                    </div>
+
+                    <div class="ProjectCard">
+                        <a href="">
+                            <img id="" src="" alt=""/>
+                            <h3>Tres en ralla</h3>
+                            <p></p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!--#endregion-->
+            
+            <!--<div class="ProjectCard">
+                    <a href="">
+                        <img id="" src="" alt=""/>
+                        <h3></h3>
+                        <p></p>
+                    </a>
+                </div>-->
+
 
         <section id="collabs" class="collabs-section">
 
